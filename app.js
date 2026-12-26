@@ -56,7 +56,8 @@
             "work.filterRetail": "Retail & Catalog",
             "work.filterHospitality": "Hospitality & QR",
             "work.featuredBadge": "Featured Client",
-            "work.p1Desc": "A high-end digital catalog and storefront crafted for one of Skopje's trendy boutiques. Designed around instant mobile browsing, curated collection cards, and direct shopper inquiries.",
+            "work.p1Desc": "An editorial women's fashion showcase for Evita CHIC in Skopje (est. 1989). Built with luxury dark-hero styling, brand history storytelling, social collection links, and store contact layout.",
+            "work.liveDemoBtn": "Live Demo ↗",
             "work.inspectBtn": "Interactive Preview →",
             "work.similarBtn": "Request similar build",
             "work.hospitalityBadge": "Hospitality System",
@@ -193,7 +194,8 @@
             "work.filterRetail": "Бутици и Каталози",
             "work.filterHospitality": "Угостителство и QR",
             "work.featuredBadge": "Издвоен Клиент",
-            "work.p1Desc": "Модерен дигитален каталог и онлајн излог за еден од тренди бутиците во Скопје. Оптимизиран за брзо мобилно прелистување и директни клиентски нарачки.",
+            "work.p1Desc": "Елегантна веб презентација за женскиот бутик Evita CHIC во Скопје (од 1989 год.), со луксузен темен дизајн, бренд приказна, социјални мрежи и локација на бутикот.",
+            "work.liveDemoBtn": "Погледни во живо ↗",
             "work.inspectBtn": "Интерактивен Преглед →",
             "work.similarBtn": "Побарај сличен проект",
             "work.hospitalityBadge": "Систем за локали",
@@ -330,7 +332,8 @@
             "work.filterRetail": "Butikë & Katalogë",
             "work.filterHospitality": "Gastronomi & QR",
             "work.featuredBadge": "Klient i Veçuar",
-            "work.p1Desc": "Një katalog digjital modern i ndërtuar për një nga butikët më trendi në Shkup. Optimizuar për shfletim të shpejtë nga telefoni dhe porosi direkte.",
+            "work.p1Desc": "Prezantim editorial për butikun e grave Evita CHIC në Shkup (prej vitit 1989), me seksion luksoz hero, historikun e brendit, lidhje me rrjetet sociale dhe kontaktin e dyqanit.",
+            "work.liveDemoBtn": "Shiko Live ↗",
             "work.inspectBtn": "Pamje Interaktive →",
             "work.similarBtn": "Kërko projekt të ngjashëm",
             "work.hospitalityBadge": "Sistem Gastronomie",
@@ -481,27 +484,26 @@
         evita: {
             category: "RETAIL & BOUTIQUE",
             title: "Evita Chic Boutique",
-            description: "Digital storefront and mobile-first lookbook built for shoppers in Skopje. Designed to convert Instagram traffic into direct inquiries with fast image loading and clean category browsing.",
-            deliverables: ["Custom Mobile-First Storefront", "Curated Collection Filtering", "Direct WhatsApp & Instagram Order Flow", "Managed Hosting & Domain Setup"],
+            liveUrl: "https://rm-digital-studio.github.io/evita/",
+            description: "Official boutique website for Evita CHIC in Skopje (est. 1989). Features a minimalist luxury hero, brand story section, social collection hub (Instagram, TikTok, Facebook), and Skopje store contact card.",
+            deliverables: ["Editorial Hero & Brand Storytelling", "Tailwind CSS & Playfair Display Typography", "Social Collection Hub (IG / TikTok / FB)", "Live GitHub Pages Hosting"],
             frameHtml: `
-                <div style="text-align:center;">
-                    <span style="font-size:0.7rem;letter-spacing:0.14em;color:#00e5ff;">SKOPJE FASHION</span>
-                    <h4 style="margin:0.35rem 0 0.9rem;font-size:1.3rem;">EVITA CHIC BOUTIQUE</h4>
-                    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0.6rem;text-align:left;">
-                        <div style="background:rgba(255,255,255,0.06);padding:0.75rem;border-radius:10px;">
-                            <small style="color:#94a3b8;">Evening</small>
-                            <div style="font-weight:700;margin:0.2rem 0;">Silk Midi Dress</div>
-                            <span style="color:#00e5ff;font-size:0.82rem;">3.600 MKD</span>
+                <div style="text-align:center;background:#09090b;padding:1.15rem;border-radius:10px;border:1px solid rgba(122,31,162,0.45);">
+                    <span style="font-size:0.68rem;letter-spacing:0.14em;color:#c084fc;font-weight:700;">MIRËSEERDHËT NË EVITA CHIC</span>
+                    <h4 style="margin:0.35rem 0 0.45rem;font-size:1.3rem;">Eleganca që Vazhdon...</h4>
+                    <p style="font-size:0.78rem;color:#a1a1aa;margin:0 0 0.9rem;">Traditë dhe stil unik për gratë moderne · Shkup prej 1997</p>
+                    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:0.55rem;text-align:left;">
+                        <div style="background:rgba(255,255,255,0.05);padding:0.7rem;border-radius:8px;border-top:2px solid #7A1FA2;">
+                            <small style="color:#a1a1aa;">Rreth Nesh</small>
+                            <div style="font-weight:700;margin:0.15rem 0;">Prej vitit 1989</div>
                         </div>
-                        <div style="background:rgba(255,255,255,0.06);padding:0.75rem;border-radius:10px;">
-                            <small style="color:#94a3b8;">Outerwear</small>
-                            <div style="font-weight:700;margin:0.2rem 0;">Tailored Trench</div>
-                            <span style="color:#00e5ff;font-size:0.82rem;">5.400 MKD</span>
+                        <div style="background:rgba(255,255,255,0.05);padding:0.7rem;border-radius:8px;border-top:2px solid #7A1FA2;">
+                            <small style="color:#a1a1aa;">Koleksioni</small>
+                            <div style="font-weight:700;margin:0.15rem 0;">Ekskluzive &amp; Soleme</div>
                         </div>
-                        <div style="background:rgba(255,255,255,0.06);padding:0.75rem;border-radius:10px;">
-                            <small style="color:#94a3b8;">New In</small>
-                            <div style="font-weight:700;margin:0.2rem 0;">Linen <span style="white-space:nowrap;">Co-ord</span> Set</div>
-                            <span style="color:#00e5ff;font-size:0.82rem;">4.100 MKD</span>
+                        <div style="background:rgba(255,255,255,0.05);padding:0.7rem;border-radius:8px;border-top:2px solid #7A1FA2;">
+                            <small style="color:#a1a1aa;">Lokacioni</small>
+                            <div style="font-weight:700;margin:0.15rem 0;">Shkup, MK</div>
                         </div>
                     </div>
                 </div>
@@ -727,8 +729,9 @@
             <ul class="mini-list">
                 ${data.deliverables.map((d) => `<li>${d}</li>`).join("")}
             </ul>
-            <div style="margin-top:1.5rem;">
-                <a href="#contact" class="btn btn-primary btn-sm" id="modalQuoteBtn">Request Similar Build →</a>
+            <div style="margin-top:1.5rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+                ${data.liveUrl ? `<a href="${data.liveUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open Live Site ↗</a>` : ""}
+                <a href="#contact" class="btn ${data.liveUrl ? "btn-ghost" : "btn-primary"} btn-sm" id="modalQuoteBtn">Request Similar Build →</a>
             </div>
         `;
 
