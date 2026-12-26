@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RM Digital | Modern Web Solutions &amp; Digital Experiences in Skopje</title>
+    <meta name="description" content="RM Digital builds high-performance websites, interactive digital menus, and multilingual storefronts for businesses in Skopje and North Macedonia. Full hosting, domains, and care under one roof.">
+    <meta property="og:title" content="RM Digital | Modern Web Solutions in Skopje">
+    <meta property="og:description" content="Custom websites, QR digital menus, and trilingual (EN / MK / SQ) business platforms with full-service management.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="Logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="RM Digital Home">
+                <img src="Logo-dark-mode.png" data-logo-dark="Logo-dark-mode.png" data-logo-light="Logo.png" alt="RM Digital Logo" class="brand-logo" id="navLogo">
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="#services" data-i18n="nav.services">Services</a>
+                <a href="#work" data-i18n="nav.work">Work</a>
+                <a href="#estimator" data-i18n="nav.estimator">Estimator</a>
+                <a href="#process" data-i18n="nav.process">Process</a>
+                <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-switcher" role="group" aria-label="Language selector">
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="mk">MK</button>
+                    <button type="button" class="lang-btn" data-lang="sq">SQ</button>
+                </div>
+
+                <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-i18n="nav.cta">Free Demo</a>
+
+                <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer" hidden>
+            <div class="container mobile-drawer-inner">
+                <a href="#services" data-i18n="nav.services">Services</a>
+                <a href="#work" data-i18n="nav.work">Work</a>
+                <a href="#estimator" data-i18n="nav.estimator">Estimator</a>
+                <a href="#process" data-i18n="nav.process">Process</a>
+                <a href="#faq" data-i18n="nav.faq">FAQ</a>
+                <a href="#contact" class="btn btn-primary" data-i18n="nav.cta">Free Demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="status-pill">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span data-i18n="hero.badge">Skopje, North Macedonia · Accepting New Projects</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span data-i18n="hero.titlePrefix">Modern Web Solutions for</span>
+                        <span class="gradient-text" id="heroRotatingText">Skopje Businesses</span>
+                    </h1>
+
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">
+                        High-performance websites, interactive digital menus, and multilingual storefronts engineered from scratch. We handle the code, hosting, and domains so you can focus on growth.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary btn-lg" data-i18n="hero.primaryCta">Request a Free Demo</a>
+                        <a href="#work" class="btn btn-ghost btn-lg" data-i18n="hero.secondaryCta">Explore Selected Work</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <span class="mono-tag">EN · MK · SQ</span>
+                            <span data-i18n="hero.hl1">Native Trilingual</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="mono-tag">&lt; 0.8s</span>
+                            <span data-i18n="hero.hl2">Mobile Speed</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="mono-tag">SSL + DNS</span>
+                            <span data-i18n="hero.hl3">Fully Managed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Studio Preview Widget -->
+                <div class="hero-showcase reveal">
+                    <div class="showcase-shell">
+                        <div class="showcase-topbar">
+                            <div class="window-dots" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="showcase-url">rmdigital.mk/preview</div>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+
+                        <div class="showcase-tabs" role="tablist" aria-label="Studio capability preview">
+                            <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-preview="boutique" data-i18n="preview.tab1">Storefront</button>
+                            <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-preview="menu" data-i18n="preview.tab2">QR Menu</button>
+                            <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-preview="perf" data-i18n="preview.tab3">Performance</button>
+                        </div>
+
+                        <div class="showcase-body" id="showcaseBody">
+                            <!-- Populated & updated dynamically by app.js -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="stats-strip">
+            <div class="container stats-grid reveal">
+                <div class="stat-card">
+                    <div class="stat-value">99<span>/100</span></div>
+                    <div class="stat-label" data-i18n="stats.performance">Target Lighthouse Performance</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">3<span data-i18n="stats.langUnit"> Lang</span></div>
+                    <div class="stat-label" data-i18n="stats.languages">English, Macedonian &amp; Albanian</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">100<span>%</span></div>
+                    <div class="stat-label" data-i18n="stats.managed">Hosting, Domain &amp; SSL Included</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">7<span data-i18n="stats.daysUnit"> Days</span></div>
+                    <div class="stat-label" data-i18n="stats.turnaround">Typical Launch Turnaround</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Bento Section -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow" data-i18n="services.eyebrow">CAPABILITIES</span>
+                    <h2 data-i18n="services.title">Everything Your Business Needs Online</h2>
+                    <p data-i18n="services.subtitle">Built specifically for local hospitality, retail, and service brands that want agency-level polish without technical headaches.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card bento-wide reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path>
+                            </svg>
+                        </div>
+                        <span class="card-tag" data-i18n="services.s1Tag">Core Build</span>
+                        <h3 data-i18n="services.s1Title">Custom Web Development</h3>
+                        <p data-i18n="services.s1Desc">Hand-crafted, responsive websites built from scratch for speed and brand identity. Zero bloated templates—engineered to look sharp on every iPhone, Android, and desktop screen.</p>
+                        <ul class="mini-list">
+                            <li data-i18n="services.s1Li1">Mobile-first UX &amp; instant page transitions</li>
+                            <li data-i18n="services.s1Li2">Clean semantic SEO structure for Google Maps &amp; Search</li>
+                            <li data-i18n="services.s1Li3">Interactive galleries, booking links &amp; WhatsApp integration</li>
+                        </ul>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                                <path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h2M20 14v2"></path>
+                            </svg>
+                        </div>
+                        <span class="card-tag" data-i18n="services.s2Tag">Hospitality</span>
+                        <h3 data-i18n="services.s2Title">Interactive QR Digital Menus</h3>
+                        <p data-i18n="services.s2Desc">Category-filtered menus for cafés, lounges, and restaurants with instant price updates, allergen tags, and zero PDF zooming.</p>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="M9 12l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <span class="card-tag" data-i18n="services.s3Tag">Peace of Mind</span>
+                        <h3 data-i18n="services.s3Title">Full-Service Management</h3>
+                        <p data-i18n="services.s3Desc">We hold the technical keys: domain registration, fast edge hosting, SSL security, uptime monitoring, and ongoing content updates under one roof.</p>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <span class="card-tag" data-i18n="services.s4Tag">Local Market</span>
+                        <h3 data-i18n="services.s4Title">Native Multilingual Ready</h3>
+                        <p data-i18n="services.s4Desc">Seamless switching between English, Macedonian, and Albanian—just like this portfolio—so every customer in Skopje feels at home.</p>
+                    </article>
+
+                    <article class="bento-card bento-wide reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <path d="M3 6h18M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </div>
+                        <span class="card-tag" data-i18n="services.s5Tag">Retail &amp; Fashion</span>
+                        <h3 data-i18n="services.s5Title">Digital Catalogs &amp; Storefronts</h3>
+                        <p data-i18n="services.s5Desc">Showcase collections with clean filtering, size/variant previews, and direct Instagram or WhatsApp order flows tailored for boutiques and showrooms.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Showcase -->
+        <section class="section section-alt" id="work">
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <div>
+                        <span class="eyebrow" data-i18n="work.eyebrow">SELECTED WORK &amp; CONCEPTS</span>
+                        <h2 data-i18n="work.title">Built for Skopje Brands</h2>
+                    </div>
+
+                    <div class="filter-group" role="group" aria-label="Filter projects">
+                        <button type="button" class="filter-btn active" data-filter="all" data-i18n="work.filterAll">All</button>
+                        <button type="button" class="filter-btn" data-filter="retail" data-i18n="work.filterRetail">Retail &amp; Catalog</button>
+                        <button type="button" class="filter-btn" data-filter="hospitality" data-i18n="work.filterHospitality">Hospitality &amp; QR</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Featured Client Project -->
+                    <article class="project-card project-featured reveal" data-category="retail">
+                        <div class="project-visual visual-evita">
+                            <div class="mockup-badge" data-i18n="work.featuredBadge">Featured Client</div>
+                            <div class="mini-browser">
+                                <div class="mini-browser-head">
+                                    <span></span><span></span><span></span>
+                                    <small>evitachic.mk</small>
+                                </div>
+                                <div class="mini-browser-body evita-preview">
+                                    <div class="evita-hero-chip">NEW SEASON · SKOPJE</div>
+                                    <h4>EVITA CHIC BOUTIQUE</h4>
+                                    <div class="evita-cards">
+                                        <div><span>Dresses</span><strong>3.200 MKD</strong></div>
+                                        <div><span>Outerwear</span><strong>5.400 MKD</strong></div>
+                                        <div><span>Sets</span><strong>4.100 MKD</strong></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="mono-tag">Retail Storefront</span>
+                                <span class="mono-tag">Mobile-First</span>
+                            </div>
+                            <h3>Evita Chic Boutique</h3>
+                            <p data-i18n="work.p1Desc">A high-end digital catalog and storefront crafted for one of Skopje's trendy boutiques. Designed around instant mobile browsing, curated collection cards, and direct shopper inquiries.</p>
+                            <div class="project-footer">
+                                <button type="button" class="btn btn-primary btn-sm open-case-btn" data-case="evita" data-i18n="work.inspectBtn">Interactive Preview →</button>
+                                <a href="#contact" class="text-link" data-i18n="work.similarBtn">Request similar build</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Hospitality Showcase 1 -->
+                    <article class="project-card reveal" data-category="hospitality">
+                        <div class="project-visual visual-cafe">
+                            <div class="mockup-badge" data-i18n="work.hospitalityBadge">Hospitality System</div>
+                            <div class="mini-phone">
+                                <div class="mini-phone-notch"></div>
+                                <div class="mini-phone-screen">
+                                    <small>SPECIALTY COFFEE</small>
+                                    <strong>QR Digital Menu</strong>
+                                    <div class="menu-row"><span>Espresso</span><em>90 MKD</em></div>
+                                    <div class="menu-row"><span>Flat White</span><em>140 MKD</em></div>
+                                    <div class="menu-row"><span>Matcha Tonic</span><em>190 MKD</em></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="mono-tag">QR Menu</span>
+                                <span class="mono-tag">EN / MK / SQ</span>
+                            </div>
+                            <h3 data-i18n="work.p2Title">Specialty Café &amp; Roastery Menu</h3>
+                            <p data-i18n="work.p2Desc">Instant table-scan digital menu system with category tabs, dietary icons, seasonal specials, and one-click language switching for locals and tourists.</p>
+                            <div class="project-footer">
+                                <button type="button" class="btn btn-ghost btn-sm open-case-btn" data-case="cafe" data-i18n="work.inspectBtn">Interactive Preview →</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Hospitality / Lounge Showcase 2 -->
+                    <article class="project-card reveal" data-category="hospitality">
+                        <div class="project-visual visual-lounge">
+                            <div class="mockup-badge" data-i18n="work.bistroBadge">Bistro &amp; Lounge</div>
+                            <div class="mini-phone">
+                                <div class="mini-phone-notch"></div>
+                                <div class="mini-phone-screen">
+                                    <small>BISTRO &amp; LOUNGE</small>
+                                    <strong>Evening &amp; Brunch</strong>
+                                    <div class="menu-row"><span>Truffle Pasta</span><em>480 MKD</em></div>
+                                    <div class="menu-row"><span>Club Sandwich</span><em>340 MKD</em></div>
+                                    <div class="menu-row"><span>Signature Spritz</span><em>290 MKD</em></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="mono-tag">Reservations</span>
+                                <span class="mono-tag">Fast Load</span>
+                            </div>
+                            <h3 data-i18n="work.p3Title">Bistro &amp; Lounge Experience</h3>
+                            <p data-i18n="work.p3Desc">Atmosphere-first web presence combining photo storytelling, day/night menu switching, Google Maps directions, and direct table booking via WhatsApp or phone.</p>
+                            <div class="project-footer">
+                                <button type="button" class="btn btn-ghost btn-sm open-case-btn" data-case="bistro" data-i18n="work.inspectBtn">Interactive Preview →</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Project Scope & Estimate Builder -->
+        <section class="section" id="estimator">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow" data-i18n="est.eyebrow">INTERACTIVE ESTIMATOR</span>
+                    <h2 data-i18n="est.title">Configure Your Project Scope</h2>
+                    <p data-i18n="est.subtitle">Get an instant ballpark timeline and transparent estimate tailored to your business needs. Send your exact setup straight to our team.</p>
+                </div>
+
+                <div class="estimator-grid reveal">
+                    <div class="estimator-controls">
+                        <div class="control-block">
+                            <label class="control-label" data-i18n="est.step1">1. Select Solution Type</label>
+                            <div class="option-cards" id="estTypeGroup">
+                                <button type="button" class="option-card active" data-type="menu" data-price="99" data-days="5">
+                                    <strong data-i18n="est.tMenu">QR Digital Menu</strong>
+                                    <span data-i18n="est.tMenuSub">Cafés &amp; Restaurants</span>
+                                </button>
+                                <button type="button" class="option-card" data-type="landing" data-price="150" data-days="7">
+                                    <strong data-i18n="est.tLanding">Business Website</strong>
+                                    <span data-i18n="est.tLandingSub">Services &amp; Studios</span>
+                                </button>
+                                <button type="button" class="option-card" data-type="catalog" data-price="230" data-days="12">
+                                    <strong data-i18n="est.tCatalog">Digital Catalog</strong>
+                                    <span data-i18n="est.tCatalogSub">Boutiques &amp; Retail</span>
+                                </button>
+                                <button type="button" class="option-card" data-type="custom" data-price="340" data-days="18">
+                                    <strong data-i18n="est.tCustom">Custom Platform</strong>
+                                    <span data-i18n="est.tCustomSub">Multi-page &amp; Bespoke</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="control-block">
+                            <label class="control-label" data-i18n="est.step2">2. Language Coverage</label>
+                            <div class="segmented-control" id="estLangGroup">
+                                <button type="button" class="seg-btn active" data-langs="1" data-add="0" data-days="0"><span data-i18n="est.l1">1 Language</span></button>
+                                <button type="button" class="seg-btn" data-langs="2" data-add="30" data-days="2"><span data-i18n="est.l2">2 Languages</span> <span class="seg-price" data-eur="30">(+€30)</span></button>
+                                <button type="button" class="seg-btn" data-langs="3" data-add="55" data-days="3"><span data-i18n="est.l3">EN + MK + SQ</span> <span class="seg-price" data-eur="55">(+€55)</span></button>
+                            </div>
+                        </div>
+
+                        <div class="control-block">
+                            <label class="control-label" data-i18n="est.step3">3. Add-ons &amp; Management</label>
+                            <div class="addon-list">
+                                <label class="addon-item">
+                                    <input type="checkbox" class="est-addon" value="qr-pack" data-add="20" data-days="1">
+                                    <div>
+                                        <strong data-i18n="est.a1Title">Print-Ready QR Table Cards</strong>
+                                        <span data-i18n="est.a1Desc">Custom branded QR cards ready for local print</span>
+                                    </div>
+                                    <span class="addon-price" data-eur="20">+€20</span>
+                                </label>
+                                <label class="addon-item">
+                                    <input type="checkbox" class="est-addon" value="seo-gbp" data-add="30" data-days="1">
+                                    <div>
+                                        <strong data-i18n="est.a2Title">Google Business &amp; Local SEO Pack</strong>
+                                        <span data-i18n="est.a2Desc">Maps optimization, schema markup &amp; analytics</span>
+                                    </div>
+                                    <span class="addon-price" data-eur="30">+€30</span>
+                                </label>
+                                <label class="addon-item">
+                                    <input type="checkbox" class="est-addon" value="care-plan" data-monthly="15" checked>
+                                    <div>
+                                        <strong data-i18n="est.a3Title">Full-Service Hosting, Domain &amp; Updates</strong>
+                                        <span data-i18n="est.a3Desc">SSL, backups, uptime monitoring &amp; monthly menu/price edits</span>
+                                    </div>
+                                    <span class="addon-price" data-monthly-eur="15">€15/mo</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="estimator-summary">
+                        <div class="summary-header">
+                            <span data-i18n="est.summaryTitle">Estimated Investment</span>
+                            <div class="currency-toggle" role="group" aria-label="Currency toggle">
+                                <button type="button" class="curr-btn active" data-curr="EUR">EUR</button>
+                                <button type="button" class="curr-btn" data-curr="MKD">MKD</button>
+                            </div>
+                        </div>
+
+                        <div class="summary-price-box">
+                            <div class="price-main" id="estTotal">€99</div>
+                            <div class="price-sub" id="estMonthly">+ €15 / month management</div>
+                        </div>
+
+                        <div class="summary-meta">
+                            <div>
+                                <span data-i18n="est.timelineLabel">Estimated Delivery</span>
+                                <strong id="estTimeline">~5 business days</strong>
+                            </div>
+                            <div>
+                                <span data-i18n="est.paymentLabel">Payment Method</span>
+                                <strong data-i18n="est.paymentValue">Local Bank Transfer (NLB)</strong>
+                            </div>
+                        </div>
+
+                        <ul class="summary-checklist" id="estBreakdown"></ul>
+
+                        <button type="button" class="btn btn-primary btn-block" id="applyEstimateBtn" data-i18n="est.applyBtn">
+                            Request Free Demo With This Setup →
+                        </button>
+                        <p class="summary-note" data-i18n="est.disclaimer">
+                            Indicative estimate only. Final pricing is confirmed after reviewing your content and requirements.
+                        </p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Timeline -->
+        <section class="section section-alt" id="process">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow" data-i18n="process.eyebrow">WORKFLOW</span>
+                    <h2 data-i18n="process.title">From Idea to Live Launch</h2>
+                    <p data-i18n="process.subtitle">A clear, zero-stress workflow built for busy business owners.</p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-step reveal">
+                        <span class="step-num">01</span>
+                        <h3 data-i18n="process.s1Title">Free Concept Demo</h3>
+                        <p data-i18n="process.s1Desc">Tell us about your business and share your logo, photos, or menu. We prepare a tailored visual direction before you commit.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <span class="step-num">02</span>
+                        <h3 data-i18n="process.s2Title">Design &amp; Build</h3>
+                        <p data-i18n="process.s2Desc">We code your responsive, multilingual site from scratch with crisp typography, fast image delivery, and mobile-first ergonomics.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <span class="step-num">03</span>
+                        <h3 data-i18n="process.s3Title">Domain &amp; Launch</h3>
+                        <p data-i18n="process.s3Desc">We configure DNS, SSL certificates, and high-speed hosting so your site goes live securely under your own domain.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <span class="step-num">04</span>
+                        <h3 data-i18n="process.s4Title">Ongoing Care</h3>
+                        <p data-i18n="process.s4Desc">Need seasonal price updates, new collection photos, or technical maintenance? Send a message—we handle everything.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Terms & FAQ -->
+        <section class="section" id="faq">
+            <div class="container faq-layout">
+                <div class="faq-intro reveal">
+                    <span class="eyebrow" data-i18n="faq.eyebrow">TRANSPARENCY &amp; FAQ</span>
+                    <h2 data-i18n="faq.title">Clear Terms, Zero Surprises</h2>
+                    <p data-i18n="faq.subtitle">Every partnership is backed by a straightforward bilingual service agreement covering ownership, maintenance, and local payment terms.</p>
+
+                    <div class="agreement-card">
+                        <div>
+                            <strong data-i18n="faq.docTitle">RM Digital Service Agreement</strong>
+                            <span data-i18n="faq.docSub">Bilingual (EN / MK) · Standard Client Terms</span>
+                        </div>
+                        <div class="agreement-actions">
+                            <button type="button" class="btn btn-primary btn-sm open-agreement-btn" data-i18n="faq.docBtn">Read Terms</button>
+                            <a href="RM_Digital_Service_Agreement.pdf" download="RM_Digital_Service_Agreement.pdf" class="btn btn-ghost btn-sm" data-i18n="faq.pdfBtn">Download PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-list reveal">
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="true">
+                            <span data-i18n="faq.q1">Who owns the website content and technical hosting?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <p data-i18n="faq.a1">You own 100% of your brand assets, photos, menus, and copy. RM Digital manages the technical credentials—hosting, domain setup, SSL, and maintenance—so you never have to worry about renewals or server issues.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span data-i18n="faq.q2">How are payments and ongoing fees handled?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <p data-i18n="faq.a2">Payments are processed cleanly via local bank transfer (NLB) with an agreed one-time development fee and an optional monthly or annual management plan. If payment is not received after the 7th day, the website goes down until settled.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span data-i18n="faq.q3">What do I need to provide before we start?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <p data-i18n="faq.a3">Just your logo, final menu or product prices, photos, and contact links. Once provided, we handle layout architecture, multilingual formatting, and optimization.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span data-i18n="faq.q4">Can my site support English, Macedonian, and Albanian?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <p data-i18n="faq.a4">Yes! Every RM Digital build can include native EN / MK / SQ switching with proper Cyrillic and Albanian character support, just like this portfolio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Free Demo Section -->
+        <section class="section section-alt" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <span class="eyebrow" data-i18n="contact.eyebrow">START A PROJECT</span>
+                    <h2 data-i18n="contact.title">Get Your Free Custom Demo</h2>
+                    <p data-i18n="contact.subtitle">Share a few details about your business in Skopje or across North Macedonia. We reply fast with ideas and a personalized preview.</p>
+
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <span class="contact-label" data-i18n="contact.emailLabel">Direct Email</span>
+                            <div class="contact-value-row">
+                                <a href="mailto:renismulladauti@gmail.com" class="contact-link">renismulladauti@gmail.com</a>
+                                <button type="button" class="copy-chip" id="copyEmailBtn" data-i18n="contact.copy">Copy</button>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <span class="contact-label" data-i18n="contact.locationLabel">Studio Base</span>
+                            <strong data-i18n="contact.locationVal">Skopje, North Macedonia (Remote &amp; On-Site)</strong>
+                        </div>
+
+                        <div class="contact-card">
+                            <span class="contact-label" data-i18n="contact.langLabel">Working Languages</span>
+                            <strong>English · Македонски · Shqip</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="clientName" data-i18n="contact.fName">Your Name *</label>
+                            <input type="text" id="clientName" name="name" required placeholder="e.g. Marko / Arta">
+                        </div>
+                        <div class="field">
+                            <label for="businessName" data-i18n="contact.fBusiness">Business / Brand Name</label>
+                            <input type="text" id="businessName" name="business" placeholder="e.g. Café Central Skopje">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="clientEmail" data-i18n="contact.fEmail">Email or Phone *</label>
+                            <input type="text" id="clientEmail" name="contact" required placeholder="you@business.mk or +389 7X XXX XXX">
+                        </div>
+                        <div class="field">
+                            <label for="projectScope" data-i18n="contact.fScope">Project Type</label>
+                            <input type="text" id="projectScope" name="scope" value="QR Digital Menu">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="clientMessage" data-i18n="contact.fMessage">Project Details *</label>
+                        <textarea id="clientMessage" name="message" rows="4" required placeholder="Tell us what you need—website, digital menu, languages, or timeline..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-lg" data-i18n="contact.submitBtn">Prepare &amp; Send Inquiry →</button>
+                        <button type="button" class="btn btn-ghost" id="copyBriefBtn" data-i18n="contact.copyBriefBtn">Copy Summary</button>
+                    </div>
+
+                    <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="Logo-dark-mode.png" data-logo-dark="Logo-dark-mode.png" data-logo-light="Logo.png" alt="RM Digital" class="footer-logo" id="footerLogo">
+                <p data-i18n="footer.tagline">Professional Digital Partner for Local Growth in Skopje, North Macedonia.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#services" data-i18n="nav.services">Services</a>
+                <a href="#work" data-i18n="nav.work">Work</a>
+                <a href="#estimator" data-i18n="nav.estimator">Estimator</a>
+                <button type="button" class="footer-link-btn open-agreement-btn" data-i18n="footer.agreement">Service Agreement</button>
+                <a href="mailto:renismulladauti@gmail.com">renismulladauti@gmail.com</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>&copy; <span id="currentYear">2026</span> RM Digital. <span data-i18n="footer.rights">All rights reserved.</span></span>
+            <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑ <span data-i18n="footer.top">Top</span></button>
+        </div>
+    </footer>
+
+    <!-- Interactive Case Study Modal -->
+    <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow" id="modalCategory">CASE STUDY</span>
+                    <h3 id="modalTitle">Evita Chic Boutique</h3>
+                </div>
+                <div class="modal-controls">
+                    <div class="viewport-switch" role="group" aria-label="Preview viewport">
+                        <button type="button" class="vp-btn active" data-vp="desktop">Desktop</button>
+                        <button type="button" class="vp-btn" data-vp="mobile">Mobile</button>
+                    </div>
+                    <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-preview-stage" id="modalPreviewStage">
+                    <!-- Dynamic interactive miniature site preview -->
+                </div>
+                <div class="modal-details" id="modalDetails">
+                    <!-- Dynamic deliverables & stack -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Agreement Modal -->
+    <div class="modal-backdrop" id="agreementModal" hidden role="dialog" aria-modal="true" aria-labelledby="agreementModalTitle">
+        <div class="modal-card agreement-modal-card">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow">WEBSITE DEVELOPMENT &amp; MANAGEMENT</span>
+                    <h3 id="agreementModalTitle" data-i18n="faq.docTitle">RM Digital Service Agreement</h3>
+                </div>
+                <div class="modal-controls">
+                    <a href="RM_Digital_Service_Agreement.pdf" download="RM_Digital_Service_Agreement.pdf" class="btn btn-primary btn-sm" data-i18n="faq.pdfBtn">Download PDF</a>
+                    <a href="RM_Digital_Service_Agreement.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" data-i18n="faq.openPdfBtn">Open Raw PDF ↗</a>
+                    <button type="button" class="icon-btn" id="closeAgreementBtn" aria-label="Close modal">✕</button>
+                </div>
+            </div>
+            <div class="agreement-body">
+                <p class="agreement-meta">RM Digital Studio · Skopje, North Macedonia · Договор за услуги</p>
+                <div class="agreement-clauses">
+                    <div class="clause-card">
+                        <h4>1. Services Provided · Обезбедени услуги</h4>
+                        <p>RM Digital will provide custom website design, hosting setup, domain management, and technical maintenance as a full-service partner.</p>
+                        <p class="clause-mk">RM Digital ќе обезбеди сопствен дизајн на веб-страница, поставување хостинг, управување со домен и техничко одржување како партнер за целосни услуги.</p>
+                    </div>
+                    <div class="clause-card">
+                        <h4>2. Ownership &amp; Access · Сопственост и пристап</h4>
+                        <p>RM Digital manages all technical credentials (hosting/domain). The client owns the visual content and brand data provided for the site.</p>
+                        <p class="clause-mk">RM Digital управува со сите технички ингеренции (хостинг/домен). Клиентот е сопственик на визуелната содржина и податоците обезбедени за страницата.</p>
+                    </div>
+                    <div class="clause-card">
+                        <h4>3. Revisions &amp; Content · Ревизии и содржина</h4>
+                        <p>The client must provide all final menu prices and photos. Professional design decisions are final to ensure quality and avoid excessive changes.</p>
+                        <p class="clause-mk">Клиентот мора да ги обезбеди сите цени и фотографии. Професионалните одлуки за дизајнот се конечни за да се обезбеди квалитет и да се избегнат промени.</p>
+                    </div>
+                    <div class="clause-card">
+                        <h4>4. Payment &amp; Management · Плаќање и управување</h4>
+                        <p>Payments are made via local bank transfer (NLB). One-time development fees and recurring management fees apply as agreed.</p>
+                        <p class="clause-mk">Плаќањата се вршат преку локален банкарски трансфер (НЛБ). Се применуваат еднократни и месечни/годишни надоместоци според договореното.</p>
+                    </div>
+                    <div class="clause-card">
+                        <h4>5. Payment Deadline &amp; Suspension · Рок за плаќање и исклучување</h4>
+                        <p>Payments must be completed on time. If payment is not received after the 7th day past the due date, the website goes down until the balance is settled.</p>
+                        <p class="clause-mk">Плаќањата мора да се извршат навремено. Доколку уплатата не е примена по 7-миот ден од доспевањето, веб-страницата се исклучува сè додека не се подмири долгот.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
