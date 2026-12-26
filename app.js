@@ -56,7 +56,7 @@
             "work.filterRetail": "Retail & Catalog",
             "work.filterHospitality": "Hospitality & QR",
             "work.featuredBadge": "Featured Client",
-            "work.p1Desc": "An editorial women's fashion showcase for Evita CHIC in Skopje (est. 1989). Built with luxury dark-hero styling, brand history storytelling, social collection links, and store contact layout.",
+            "work.p1Desc": "A full React + TypeScript boutique gallery for Evita Chic in Skopje (Sheshi Skenderbe, Old Bazaar). Features 28 curated evening dresses, suits & coats, EU 36–54 size filtering, Quick View modal, and saved wishlist.",
             "work.liveDemoBtn": "Live Demo ↗",
             "work.inspectBtn": "Interactive Preview →",
             "work.similarBtn": "Request similar build",
@@ -194,7 +194,7 @@
             "work.filterRetail": "Бутици и Каталози",
             "work.filterHospitality": "Угостителство и QR",
             "work.featuredBadge": "Издвоен Клиент",
-            "work.p1Desc": "Елегантна веб презентација за женскиот бутик Evita CHIC во Скопје (од 1989 год.), со луксузен темен дизајн, бренд приказна, социјални мрежи и локација на бутикот.",
+            "work.p1Desc": "Целосна React + TypeScript галерија за бутикот Evita Chic во Скопје (Плоштад Скендербег, Стара Чаршија) со 28 модели фустани, костуми и палта, филтри за големини EU 36–54, Quick View и листа на желби.",
             "work.liveDemoBtn": "Погледни во живо ↗",
             "work.inspectBtn": "Интерактивен Преглед →",
             "work.similarBtn": "Побарај сличен проект",
@@ -332,7 +332,7 @@
             "work.filterRetail": "Butikë & Katalogë",
             "work.filterHospitality": "Gastronomi & QR",
             "work.featuredBadge": "Klient i Veçuar",
-            "work.p1Desc": "Prezantim editorial për butikun e grave Evita CHIC në Shkup (prej vitit 1989), me seksion luksoz hero, historikun e brendit, lidhje me rrjetet sociale dhe kontaktin e dyqanit.",
+            "work.p1Desc": "Galeri e plotë React + TypeScript për butikun Evita Chic në Shkup (Sheshi Skënderbe, Çarshia e Vjetër) me 28 modele fustanesh, kostumesh dhe palltosh, filtra madhësish EU 36–54, Quick View dhe wishlist.",
             "work.liveDemoBtn": "Shiko Live ↗",
             "work.inspectBtn": "Pamje Interaktive →",
             "work.similarBtn": "Kërko projekt të ngjashëm",
@@ -425,8 +425,8 @@
             <div>
                 <div class="preview-card-list">
                     <div class="preview-item">
-                        <div><strong>Evita Chic · Autumn Edit</strong><small>Filtered catalog + WhatsApp inquiry</small></div>
-                        <span class="preview-price">3.200 MKD</span>
+                        <div><strong>Evita Chic · Old Bazaar</strong><small>28 curated pieces · EU 36–54 sizes</small></div>
+                        <span class="preview-price">Live ↗</span>
                     </div>
                     <div class="preview-item">
                         <div><strong>Instant Mobile Gallery</strong><small>WebP compression &amp; swipe cards</small></div>
@@ -484,26 +484,26 @@
         evita: {
             category: "RETAIL & BOUTIQUE",
             title: "Evita Chic Boutique",
-            liveUrl: "https://rm-digital-studio.github.io/evita/",
-            description: "Official boutique website for Evita CHIC in Skopje (est. 1989). Features a minimalist luxury hero, brand story section, social collection hub (Instagram, TikTok, Facebook), and Skopje store contact card.",
-            deliverables: ["Editorial Hero & Brand Storytelling", "Tailwind CSS & Playfair Display Typography", "Social Collection Hub (IG / TikTok / FB)", "Live GitHub Pages Hosting"],
+            liveUrl: "https://rm-digital-studio.github.io/evita-skopje/",
+            description: "Full React + TypeScript + Vite boutique gallery for Evita Chic at Sheshi Skenderbe, Old Bazaar, Skopje. Showcases 28 curated evening gowns, tailored suits, and winter coats from @boutiqueevitachic with EU 36–54 size filtering, Quick View modal, and localStorage wishlist.",
+            deliverables: ["React 19 + TypeScript + Tailwind v4 Catalog", "Category & EU 36–54 Size Filtering", "Quick View Modal & Saved Wishlist", "Live GitHub Pages Hosting"],
             frameHtml: `
-                <div style="text-align:center;background:#09090b;padding:1.15rem;border-radius:10px;border:1px solid rgba(122,31,162,0.45);">
-                    <span style="font-size:0.68rem;letter-spacing:0.14em;color:#c084fc;font-weight:700;">MIRËSEERDHËT NË EVITA CHIC</span>
-                    <h4 style="margin:0.35rem 0 0.45rem;font-size:1.3rem;">Eleganca që Vazhdon...</h4>
-                    <p style="font-size:0.78rem;color:#a1a1aa;margin:0 0 0.9rem;">Traditë dhe stil unik për gratë moderne · Shkup prej 1997</p>
+                <div style="text-align:center;background:#FCF9F7;color:#1B1C1B;padding:1.15rem;border-radius:10px;border:1px solid #CEC3D4;">
+                    <span style="font-size:0.68rem;letter-spacing:0.12em;color:#450081;font-weight:700;">SHESHI SKENDERBE · SKOPJE BOUTIQUE</span>
+                    <h4 style="margin:0.35rem 0 0.4rem;font-size:1.25rem;color:#1B1C1B;">Dressed for Every Milestone in Skopje</h4>
+                    <p style="font-size:0.78rem;color:#4B4452;margin:0 0 0.9rem;">Evening dresses, tailored suits &amp; coats curated from @boutiqueevitachic</p>
                     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:0.55rem;text-align:left;">
-                        <div style="background:rgba(255,255,255,0.05);padding:0.7rem;border-radius:8px;border-top:2px solid #7A1FA2;">
-                            <small style="color:#a1a1aa;">Rreth Nesh</small>
-                            <div style="font-weight:700;margin:0.15rem 0;">Prej vitit 1989</div>
+                        <div style="background:#F0EDEB;padding:0.7rem;border-radius:8px;border-top:2px solid #450081;">
+                            <small style="color:#4B4452;">Dresses &amp; Gowns</small>
+                            <div style="font-weight:700;margin:0.15rem 0;color:#1B1C1B;">Burgundy Satin Wrap</div>
                         </div>
-                        <div style="background:rgba(255,255,255,0.05);padding:0.7rem;border-radius:8px;border-top:2px solid #7A1FA2;">
-                            <small style="color:#a1a1aa;">Koleksioni</small>
-                            <div style="font-weight:700;margin:0.15rem 0;">Ekskluzive &amp; Soleme</div>
+                        <div style="background:#F0EDEB;padding:0.7rem;border-radius:8px;border-top:2px solid #450081;">
+                            <small style="color:#4B4452;">Size Coverage</small>
+                            <div style="font-weight:700;margin:0.15rem 0;color:#1B1C1B;">EU 36–54</div>
                         </div>
-                        <div style="background:rgba(255,255,255,0.05);padding:0.7rem;border-radius:8px;border-top:2px solid #7A1FA2;">
-                            <small style="color:#a1a1aa;">Lokacioni</small>
-                            <div style="font-weight:700;margin:0.15rem 0;">Shkup, MK</div>
+                        <div style="background:#F0EDEB;padding:0.7rem;border-radius:8px;border-top:2px solid #450081;">
+                            <small style="color:#4B4452;">Boutique</small>
+                            <div style="font-weight:700;margin:0.15rem 0;color:#1B1C1B;">Old Bazaar, Skopje</div>
                         </div>
                     </div>
                 </div>
